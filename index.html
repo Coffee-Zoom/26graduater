@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>高清图片展示</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #f7f7f7; margin:0; padding:0; }
+    h1 { margin:20px 0; }
+    .photo-container { display:flex; flex-direction:column; align-items:center; gap:20px; padding-bottom:20px; }
+    img { max-width:90%; height:auto; border-radius:8px; box-shadow:0 2px 12px rgba(0,0,0,0.2); }
+  </style>
+</head>
+<body>
+  <h1>高清图片展示</h1>
+  <div class="photo-container" id="photos"></div>
+
+  <script>
+    // 1️⃣ 设置要显示的子文件夹名字，比如 'alice' 或 'bob'
+    const folder = 'hxfy'; // 修改为不同人对应的子文件夹名
+
+    // 2️⃣ 图片文件列表（按实际文件名写）
+    const images = [
+      'hxfy(1).jpg',
+      'hxfy(2).jpg',
+      'hxfy(3).jpg',
+      'hxfy(4).jpg',
+      'hxfy(5).jpg',
+      'hxfy(6).jpg',
+      'hxfy(7).jpg',
+      'hxfy(8).jpg',
+      'hxfy(9).jpg',
+      'hxfy(10).jpg',
+      'hxfy(11).jpg',
+      'hxfy(12).jpg',
+      'hxfy(13).jpg',
+      'hxfy(14).jpg',
+      'hxfy(15).jpg',
+      'hxfy(16).jpg',
+      'hxfy(17).jpg',
+      'hxfy(18).jpg',
+      'hxfy(19).jpg',
+      'hxfy(20).jpg',
+    
+      // 如果有更多图片，继续添加
+    ];
+
+    const container = document.getElementById('photos');
+
+    images.forEach(imgName => {
+      const img = document.createElement('img');
+      img.src = `images/${folder}/${imgName}`;
+      img.alt = imgName;
+      container.appendChild(img);
+    });
+  </script>
+</body>
+</html>
